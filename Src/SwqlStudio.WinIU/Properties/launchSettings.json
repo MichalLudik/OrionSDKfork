@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SwqlStudio.WinIU (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SwqlStudio.WinIU (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
